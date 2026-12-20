@@ -1,8 +1,8 @@
 # Bravely Ignored by Three Devices
 
-![make.fun badge](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d.svg)
-![rank](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d/rizalarkana77/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d-remake/rank.svg)
-![reward](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d/rizalarkana77/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d-remake/reward.svg)
+[![make.fun](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d.svg)](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d)
+[![rank](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d/rizalarkana77/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d-remake/rank.svg)](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d)
+[![reward](https://make.fun/badge/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d/rizalarkana77/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d-remake/reward.svg)](https://make.fun/bounty/u-ikancesi-the-funniest-one-line-out-of-office-auto-c243e14d)
 
 Entry for the make.fun competition "The Funniest One-Line Out-of-Office
 Auto-Reply" (remake).
